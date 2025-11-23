@@ -1,0 +1,101 @@
+
+@font-face {
+  font-family: 'SoftFont';
+  src: url('/assets/fonts/soft.ttf') format('truetype');
+}
+
+
+@font-face {
+  font-family: 'BoldFont';
+  src: url('/assets/fonts/bkoodak.ttf') format('truetype');
+}
+
+
+
+* {
+  margin: 0;
+}
+
+.container {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url('/assets/images/bg_profile.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.logo {
+  position: absolute;
+  background-repeat: no-repeat;
+  background-size: contain;
+  bottom:-10px;
+  left: 0;
+  width:clamp(580px,30vw,680px);
+  height: auto;
+  transition: transform 0.6s ease;
+}
+
+.logo:hover{
+transform: perspective(900px) rotate(-25deg) scale(1.4);
+}
+.box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(78, 24, 144);
+  border-radius: 15px;
+  box-shadow:
+    -10px -10px 20px rgba(255, 255, 255, 0.15),
+    10px 10px 20px rgba(0, 0, 0, 0.4); 
+    z-index: 2;
+}
+
+.box > img {
+  min-width: 30px ;
+  height: auto;
+  margin-bottom: 50px;
+  clip-path: circle(35% at center);
+  transition: clip-path 1s ease-in-out;
+}
+
+.box > img:hover {
+  clip-path: circle(100% at center);
+}
+
+.box > div {
+  margin-bottom: 40px;
+  font-size: 4em;
+  font-family: var(--fontLb);
+  color: rgb(255, 255, 255);
+}
+
+.box > * {
+  margin: 10px;
+}
+
+.box > button {
+  padding: 5px;
+  font-size: 2rem;
+  background-color: rgb(242, 229, 211);
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  font-family: var(--fontBt);
+  transition: background-color 0.3s ease;
+}
+
+.box > button:hover {
+  background-color: rgb(235, 210, 175);
+}
+
+.box > button:active {
+  background-color: rgb(242, 189, 114);
+}
+

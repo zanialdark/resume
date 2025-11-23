@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+}
+
+@font-face {
+  font-family: 'banfont';
+  src: url('/assets/fonts/banner.ttf') format('truetype');
+}
+
+.banner {
+  width: 100%;
+  min-height: 100px;
+  background-color: rgb(26, 26, 163);
+  box-shadow:
+    -10px -10px 20px rgba(255, 255, 255, 0.15),
+    10px 10px 20px rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: space-between;   /* 👈 این مهمه */
+  align-items: center;
+  padding-bottom: 40px;
+  position: relative;}
+
+.banner img {
+  background-size: contain;
+  width: 5vw;
+  transform: translateY(12px);
+  margin-left: 12px;
+}
+
+p {
+  margin-right: 50px;
+  color: white;
+  font-size: 2.6vw;
+  font-family: banfont;
+}

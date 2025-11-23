@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+}
+.profile_resume {
+  display: flex;
+  flex-direction: column;
+  gap: 40vh;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+}
